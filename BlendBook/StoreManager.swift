@@ -16,6 +16,7 @@ enum UnlockLimits {
     /// is the MVP interpretation of that contrast.)
     static func memoRecipeLimit(isPro: Bool) -> Int? { isPro ? nil : 3 }
 
+    @MainActor
     static func canEditMemo(recipe: Recipe, userData: UserDataStore, isPro: Bool) -> Bool {
         if isPro || userData.hasMemo(recipe) { return true }
         guard let limit = memoRecipeLimit(isPro: isPro) else { return true }
