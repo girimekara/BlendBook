@@ -70,7 +70,7 @@ struct ShoppingListView: View {
             VStack(alignment: .leading, spacing: 2) {
                 Text(recipeStore.localizedIngredientName(item.ingredientKey))
                     .strikethrough(item.isChecked)
-                    .foregroundStyle(item.isChecked ? .secondary : .primary)
+                    .foregroundStyle(item.isChecked ? Color.secondary : Color.primary)
                 ForEach(item.sortedAmounts, id: \.amount) { entry in
                     Text(entry.count > 1 ? "\(entry.amount) ×\(entry.count)" : entry.amount)
                         .font(.caption)
