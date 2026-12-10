@@ -1,0 +1,6917 @@
+[
+  {
+    "id": "green-01",
+    "name_en": "Morning Green Revival",
+    "name_ja": "朝のグリーンリバイバル",
+    "category": "green",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "chia seeds",
+        "name_ja": "チアシード",
+        "amount": "1 tbsp (12 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the spinach, banana, mango and chia seeds.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "ほうれん草、バナナ、マンゴー、チアシードを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 250,
+      "protein_g": 5.9,
+      "fiber_g": 10.1,
+      "vitamin_c_mg": 48
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "green-02",
+    "name_en": "Garden Morning Glow",
+    "name_ja": "庭の朝の輝き",
+    "category": "green",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "green apple",
+        "name_ja": "青りんご",
+        "amount": "1 apple (182 g)",
+        "unit": "apple"
+      },
+      {
+        "name_en": "cucumber",
+        "name_ja": "きゅうり",
+        "amount": "1 cup (104 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the spinach, green apple, cucumber and mint leaves.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "ほうれん草、青りんご、きゅうり、ミントの葉を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 169,
+      "protein_g": 3.2,
+      "fiber_g": 6.4,
+      "vitamin_c_mg": 29
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "low-sugar"
+    ],
+    "season": "spring"
+  },
+  {
+    "id": "green-03",
+    "name_en": "Emerald Garden Smoothie",
+    "name_ja": "エメラルドガーデンスムージー",
+    "category": "green",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "kale",
+        "name_ja": "ケール",
+        "amount": "1 cup (67 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pear",
+        "name_ja": "なし",
+        "amount": "1 pear (178 g)",
+        "unit": "pear"
+      },
+      {
+        "name_en": "avocado",
+        "name_ja": "アボカド",
+        "amount": "1/4 avocado (50 g)",
+        "unit": "avocado"
+      },
+      {
+        "name_en": "lemon juice",
+        "name_ja": "レモン汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender and add the kale.",
+      "Blend for 30 seconds, until the greens are fully broken down.",
+      "Add the pear, avocado and lemon juice and blend on high for 45 seconds.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクとケールをブレンダーに入れる。",
+      "葉野菜が完全に崩れるまで、30秒ブレンドする。",
+      "残りのなし、アボカド、レモン汁を加えて、高速で45秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 338,
+      "protein_g": 6.8,
+      "fiber_g": 12.2,
+      "vitamin_c_mg": 97
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "green-04",
+    "name_en": "Leafy Sunrise Blend",
+    "name_ja": "葉野菜のサンライズブレンド",
+    "category": "green",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "romaine lettuce",
+        "name_ja": "ロメインレタス",
+        "amount": "1 cup (47 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "pineapple",
+        "name_ja": "パイナップル",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "flaxseed",
+        "name_ja": "亜麻仁",
+        "amount": "1 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the romaine lettuce, banana, pineapple and flaxseed.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra banana slices, and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "ロメインレタス、バナナ、パイナップル、亜麻仁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、バナナを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 240,
+      "protein_g": 5.2,
+      "fiber_g": 8.0,
+      "vitamin_c_mg": 56
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "green-05",
+    "name_en": "Green Orchard Morning",
+    "name_ja": "グリーンオーチャードモーニング",
+    "category": "green",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "apple",
+        "name_ja": "りんご",
+        "amount": "1 apple (182 g)",
+        "unit": "apple"
+      },
+      {
+        "name_en": "kiwi",
+        "name_ja": "キウイ",
+        "amount": "1 kiwi (69 g)",
+        "unit": "kiwi"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1 tsp (2 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the spinach, apple, kiwi and fresh ginger.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "ほうれん草、りんご、キウイ、生姜を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 73,
+      "protein_g": 1.1,
+      "fiber_g": 3.6,
+      "vitamin_c_mg": 44
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "low-sugar"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "green-06",
+    "name_en": "Cool Cucumber Garden",
+    "name_ja": "クールキュウリガーデン",
+    "category": "green",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cucumber",
+        "name_ja": "きゅうり",
+        "amount": "1 cup (104 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1/2 cup (15 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1 cup (24 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the cucumber, spinach, lime juice and mint leaves.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "きゅうり、ほうれん草、ライム汁、ミントの葉を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 80,
+      "protein_g": 2.6,
+      "fiber_g": 2.4,
+      "vitamin_c_mg": 25
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "low-sugar"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "green-07",
+    "name_en": "Spinach Mango Sunrise",
+    "name_ja": "ほうれん草マンゴーサンライズ",
+    "category": "green",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "chia seeds",
+        "name_ja": "チアシード",
+        "amount": "1 tbsp (12 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender and add the spinach.",
+      "Blend for 30 seconds, until the greens are fully broken down.",
+      "Add the mango, banana and chia seeds and blend on high for 45 seconds.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクとほうれん草をブレンダーに入れる。",
+      "葉野菜が完全に崩れるまで、30秒ブレンドする。",
+      "残りのマンゴー、バナナ、チアシードを加えて、高速で45秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 246,
+      "protein_g": 5.9,
+      "fiber_g": 9.8,
+      "vitamin_c_mg": 73
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "green-08",
+    "name_en": "Kale Pineapple Breeze",
+    "name_ja": "ケールパイナップルブリーズ",
+    "category": "green",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "kale",
+        "name_ja": "ケール",
+        "amount": "1 cup (67 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pineapple",
+        "name_ja": "パイナップル",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "flaxseed",
+        "name_ja": "亜麻仁",
+        "amount": "1 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the kale, pineapple, banana and flaxseed.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra pineapple slices, and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "ケール、パイナップル、バナナ、亜麻仁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、パイナップルを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 270,
+      "protein_g": 6.3,
+      "fiber_g": 7.9,
+      "vitamin_c_mg": 170
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "green-09",
+    "name_en": "Green Apple Meadow",
+    "name_ja": "グリーンアップルメドウ",
+    "category": "green",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "green apple",
+        "name_ja": "青りんご",
+        "amount": "1 apple (182 g)",
+        "unit": "apple"
+      },
+      {
+        "name_en": "avocado",
+        "name_ja": "アボカド",
+        "amount": "1/4 avocado (50 g)",
+        "unit": "avocado"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the spinach, green apple, avocado and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "ほうれん草、青りんご、アボカド、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 334,
+      "protein_g": 5.4,
+      "fiber_g": 10.5,
+      "vitamin_c_mg": 21
+    },
+    "tags": [
+      "green",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "green-10",
+    "name_en": "Avocado Green Cloud",
+    "name_ja": "アボカドグリーンクラウド",
+    "category": "green",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "avocado",
+        "name_ja": "アボカド",
+        "amount": "1/2 avocado (100 g)",
+        "unit": "avocado"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the spinach, avocado, banana and lime juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "ほうれん草、アボカド、バナナ、ライム汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 127,
+      "protein_g": 2.3,
+      "fiber_g": 4.5,
+      "vitamin_c_mg": 14
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "fruit-01",
+    "name_en": "Sunrise Berry Burst",
+    "name_ja": "サンライズベリーバースト",
+    "category": "fruit",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mixed berries",
+        "name_ja": "ミックスベリー",
+        "amount": "1 cup (140 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the mixed berries, banana and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "ミックスベリー、バナナ、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 237,
+      "protein_g": 3.3,
+      "fiber_g": 8.1,
+      "vitamin_c_mg": 30
+    },
+    "tags": [
+      "fruit",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "fruit-02",
+    "name_en": "Mango Tango Morning",
+    "name_ja": "マンゴタンゴモーニング",
+    "category": "fruit",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pineapple",
+        "name_ja": "パイナップル",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the mango, pineapple, banana and lime juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "マンゴー、パイナップル、バナナ、ライム汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 243,
+      "protein_g": 3.2,
+      "fiber_g": 5.3,
+      "vitamin_c_mg": 114
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-03",
+    "name_en": "Berry Banana Bliss",
+    "name_ja": "ベリーバナナブリス",
+    "category": "fruit",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "strawberries",
+        "name_ja": "いちご",
+        "amount": "1 cup (152 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "blueberries",
+        "name_ja": "ブルーベリー",
+        "amount": "1/2 cup (74 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "chia seeds",
+        "name_ja": "チアシード",
+        "amount": "1 tbsp (12 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the strawberries, banana, blueberries and chia seeds.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra strawberries, and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "いちご、バナナ、ブルーベリー、チアシードを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、いちごを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 375,
+      "protein_g": 7.8,
+      "fiber_g": 14.9,
+      "vitamin_c_mg": 106
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "fruit-04",
+    "name_en": "Pineapple Paradise Cup",
+    "name_ja": "パイナップルパラダイスカップ",
+    "category": "fruit",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "coconut milk",
+        "name_ja": "ココナッツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pineapple",
+        "name_ja": "パイナップル",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      }
+    ],
+    "steps": [
+      "Pour the coconut milk into the blender.",
+      "Add the pineapple, mango and banana.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツミルクをブレンダーに入れる。",
+      "パイナップル、マンゴー、バナナを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 285,
+      "protein_g": 3.2,
+      "fiber_g": 5.2,
+      "vitamin_c_mg": 115
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-05",
+    "name_en": "Strawberry Cloud Cup",
+    "name_ja": "ストロベリークラウドカップ",
+    "category": "fruit",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "strawberries",
+        "name_ja": "いちご",
+        "amount": "1 cup (152 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the strawberries, banana, vanilla extract and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "いちご、バナナ、バニラエッセンス、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 174,
+      "protein_g": 5.2,
+      "fiber_g": 3.0,
+      "vitamin_c_mg": 50
+    },
+    "tags": [
+      "fruit",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "spring"
+  },
+  {
+    "id": "fruit-06",
+    "name_en": "Peach Melba Morning",
+    "name_ja": "ピーチメルバモーニング",
+    "category": "fruit",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "peach",
+        "name_ja": "もも",
+        "amount": "1 cup (154 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "raspberries",
+        "name_ja": "ラズベリー",
+        "amount": "1/2 cup (62 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the peach, raspberries, banana and vanilla extract.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra peach slices, and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "もも、ラズベリー、バナナ、バニラエッセンスを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、ももを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 186,
+      "protein_g": 3.8,
+      "fiber_g": 7.8,
+      "vitamin_c_mg": 31
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-07",
+    "name_en": "Tropical Sunset Cup",
+    "name_ja": "トロピカルサンセットカップ",
+    "category": "fruit",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "papaya",
+        "name_ja": "パパイヤ",
+        "amount": "1/2 cup (70 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pineapple",
+        "name_ja": "パイナップル",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the mango, papaya, pineapple and lime juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "マンゴー、パパイヤ、パイナップル、ライム汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 222,
+      "protein_g": 2.9,
+      "fiber_g": 5.0,
+      "vitamin_c_mg": 154
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-08",
+    "name_en": "Cherry Berry Morning",
+    "name_ja": "チェリーベリーモーニング",
+    "category": "fruit",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cherries",
+        "name_ja": "さくらんぼ",
+        "amount": "1 cup (154 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "blueberries",
+        "name_ja": "ブルーベリー",
+        "amount": "1/2 cup (74 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "almond butter",
+        "name_ja": "アーモンドバター",
+        "amount": "1 tbsp (16 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the cherries, blueberries, banana and almond butter.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "さくらんぼ、ブルーベリー、バナナ、アーモンドバターを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 392,
+      "protein_g": 9.3,
+      "fiber_g": 10.3,
+      "vitamin_c_mg": 22
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-09",
+    "name_en": "Orange Cream Sunrise",
+    "name_ja": "オレンジクリームサンライズ",
+    "category": "fruit",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "orange juice",
+        "name_ja": "オレンジジュース",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "orange",
+        "name_ja": "オレンジ",
+        "amount": "1 orange (131 g)",
+        "unit": "orange"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "Greek yogurt",
+        "name_ja": "ギリシャヨーグルト",
+        "amount": "1/2 cup (122 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the orange juice into the blender.",
+      "Add the orange, banana and Greek yogurt.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra orange, and serve right away."
+    ],
+    "steps_ja": [
+      "オレンジジュースをブレンダーに入れる。",
+      "オレンジ、バナナ、ギリシャヨーグルトを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、オレンジを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 352,
+      "protein_g": 16.5,
+      "fiber_g": 6.7,
+      "vitamin_c_mg": 142
+    },
+    "tags": [
+      "fruit",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "winter"
+  },
+  {
+    "id": "fruit-10",
+    "name_en": "Watermelon Summer Cup",
+    "name_ja": "スイカサマーカップ",
+    "category": "fruit",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "watermelon",
+        "name_ja": "すいか",
+        "amount": "1 cup (152 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "strawberries",
+        "name_ja": "いちご",
+        "amount": "1/2 cup (76 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the watermelon, strawberries, mint leaves and lime juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "すいか、いちご、ミントの葉、ライム汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 40,
+      "protein_g": 0.9,
+      "fiber_g": 1.4,
+      "vitamin_c_mg": 32
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "protein-01",
+    "name_en": "Peanut Power Morning",
+    "name_ja": "ピーナッツパワーモーニング",
+    "category": "protein",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "peanut butter",
+        "name_ja": "ピーナッツバター",
+        "amount": "2 tbsp (32 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "rolled oats",
+        "name_ja": "オートミール",
+        "amount": "1/2 cup (40 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the banana, peanut butter, rolled oats and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "バナナ、ピーナッツバター、オートミール、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 631,
+      "protein_g": 21.6,
+      "fiber_g": 10.1,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-02",
+    "name_en": "Vanilla Protein Sunrise",
+    "name_ja": "バニラプロテインサンライズ",
+    "category": "protein",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "vanilla protein powder",
+        "name_ja": "バニラプロテインパウダー",
+        "amount": "1 scoop (30 g)",
+        "unit": "scoop"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "rolled oats",
+        "name_ja": "オートミール",
+        "amount": "1/4 cup (20 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the vanilla protein powder, banana, rolled oats and vanilla extract.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "バニラプロテインパウダー、バナナ、オートミール、バニラエッセンスを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 344,
+      "protein_g": 28.9,
+      "fiber_g": 6.1,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-03",
+    "name_en": "Chocolate Peanut Power",
+    "name_ja": "チョコレートピーナッツパワー",
+    "category": "protein",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "vanilla protein powder",
+        "name_ja": "バニラプロテインパウダー",
+        "amount": "1 scoop (30 g)",
+        "unit": "scoop"
+      },
+      {
+        "name_en": "peanut butter",
+        "name_ja": "ピーナッツバター",
+        "amount": "2 tbsp (32 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1 tbsp (5 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the vanilla protein powder, peanut butter, cocoa powder and banana.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra banana slices, and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "バニラプロテインパウダー、ピーナッツバター、ココアパウダー、バナナを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、バナナを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 547,
+      "protein_g": 36.3,
+      "fiber_g": 11.1,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-04",
+    "name_en": "Almond Butter Strength",
+    "name_ja": "アーモンドバターストレングス",
+    "category": "protein",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "almond butter",
+        "name_ja": "アーモンドバター",
+        "amount": "2 tbsp (32 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "rolled oats",
+        "name_ja": "オートミール",
+        "amount": "1/2 cup (40 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the almond butter, banana, rolled oats and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "アーモンドバター、バナナ、オートミール、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 521,
+      "protein_g": 14.6,
+      "fiber_g": 11.1,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-05",
+    "name_en": "Berry Protein Boost",
+    "name_ja": "ベリープロテインブースト",
+    "category": "protein",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "soy milk",
+        "name_ja": "豆乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "vanilla protein powder",
+        "name_ja": "バニラプロテインパウダー",
+        "amount": "1 scoop (30 g)",
+        "unit": "scoop"
+      },
+      {
+        "name_en": "blueberries",
+        "name_ja": "ブルーベリー",
+        "amount": "1 cup (148 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "chia seeds",
+        "name_ja": "チアシード",
+        "amount": "1 tbsp (12 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the soy milk into the blender.",
+      "Add the vanilla protein powder, blueberries, banana and chia seeds.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "豆乳をブレンダーに入れる。",
+      "バニラプロテインパウダー、ブルーベリー、バナナ、チアシードを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 197,
+      "protein_g": 17.4,
+      "fiber_g": 6.1,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "detox-01",
+    "name_en": "Cucumber Lemon Cleanse",
+    "name_ja": "キュウリレモンクレンズ",
+    "category": "detox",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cucumber",
+        "name_ja": "きゅうり",
+        "amount": "1 cup (104 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lemon juice",
+        "name_ja": "レモン汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1/2 tsp (1 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the cucumber, lemon juice, mint leaves and fresh ginger.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "きゅうり、レモン汁、ミントの葉、生姜を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 26,
+      "protein_g": 1.1,
+      "fiber_g": 1.2,
+      "vitamin_c_mg": 12
+    },
+    "tags": [
+      "detox",
+      "vegan",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "detox-02",
+    "name_en": "Green Detox Morning",
+    "name_ja": "グリーンデトックスモーニング",
+    "category": "detox",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cucumber",
+        "name_ja": "きゅうり",
+        "amount": "1/2 cup (52 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "green apple",
+        "name_ja": "青りんご",
+        "amount": "1/2 apple (91 g)",
+        "unit": "apple"
+      },
+      {
+        "name_en": "lemon juice",
+        "name_ja": "レモン汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the spinach, cucumber, green apple and lemon juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "ほうれん草、きゅうり、青りんご、レモン汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 112,
+      "protein_g": 2.2,
+      "fiber_g": 3.2,
+      "vitamin_c_mg": 24
+    },
+    "tags": [
+      "detox",
+      "vegan",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "detox-03",
+    "name_en": "Carrot Ginger Glow",
+    "name_ja": "キャロットジンジャーグロー",
+    "category": "detox",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "carrot",
+        "name_ja": "にんじん",
+        "amount": "1 carrot (61 g)",
+        "unit": "carrot"
+      },
+      {
+        "name_en": "orange",
+        "name_ja": "オレンジ",
+        "amount": "1 orange (131 g)",
+        "unit": "orange"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1 tsp (2 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "turmeric",
+        "name_ja": "ターメリック",
+        "amount": "1/2 tsp (2 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the carrot, orange, fresh ginger, turmeric and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "にんじん、オレンジ、生姜、ターメリック、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 126,
+      "protein_g": 1.9,
+      "fiber_g": 5.0,
+      "vitamin_c_mg": 74
+    },
+    "tags": [
+      "detox",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "dessert-01",
+    "name_en": "Chocolate Banana Dream",
+    "name_ja": "チョコレートバナナドリーム",
+    "category": "dessert",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "frozen banana",
+        "name_ja": "冷凍バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1 tbsp (5 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "peanut butter",
+        "name_ja": "ピーナッツバター",
+        "amount": "1 tbsp (16 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the frozen banana, cocoa powder, peanut butter, honey and vanilla extract.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "冷凍バナナ、ココアパウダー、ピーナッツバター、はちみつ、バニラエッセンスを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 406,
+      "protein_g": 13.8,
+      "fiber_g": 6.6,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "dessert-02",
+    "name_en": "Strawberry Cream Dream",
+    "name_ja": "ストロベリークリームドリーム",
+    "category": "dessert",
+    "tier": "free",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "strawberries",
+        "name_ja": "いちご",
+        "amount": "1 cup (152 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "Greek yogurt",
+        "name_ja": "ギリシャヨーグルト",
+        "amount": "1 cup (245 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the strawberries, Greek yogurt, banana, honey and vanilla extract.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "いちご、ギリシャヨーグルト、バナナ、はちみつ、バニラエッセンスを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 221,
+      "protein_g": 16.8,
+      "fiber_g": 2.3,
+      "vitamin_c_mg": 47
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly"
+    ],
+    "season": "spring"
+  },
+  {
+    "id": "green-11",
+    "name_en": "Minty Green Garden",
+    "name_ja": "ミントグリーンガーデン",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "romaine lettuce",
+        "name_ja": "ロメインレタス",
+        "amount": "1 cup (47 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cucumber",
+        "name_ja": "きゅうり",
+        "amount": "1 cup (104 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1 cup (24 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "kiwi",
+        "name_ja": "キウイ",
+        "amount": "1 kiwi (69 g)",
+        "unit": "kiwi"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender and add the romaine lettuce and mint leaves.",
+      "Blend for 30 seconds, until the greens are fully broken down.",
+      "Add the cucumber and kiwi and blend on high for 45 seconds.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水とロメインレタス、ミントの葉をブレンダーに入れる。",
+      "葉野菜が完全に崩れるまで、30秒ブレンドする。",
+      "残りのきゅうり、キウイを加えて、高速で45秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 76,
+      "protein_g": 2.9,
+      "fiber_g": 5.1,
+      "vitamin_c_mg": 88
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "low-sugar"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "green-12",
+    "name_en": "Tropical Green Wave",
+    "name_ja": "トロピカルグリーンウェーブ",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "kale",
+        "name_ja": "ケール",
+        "amount": "1/2 cup (34 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pineapple",
+        "name_ja": "パイナップル",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the kale, mango, pineapple and banana.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra mango slices, and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "ケール、マンゴー、パイナップル、バナナを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、マンゴーを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 256,
+      "protein_g": 4.3,
+      "fiber_g": 6.0,
+      "vitamin_c_mg": 150
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "green-13",
+    "name_en": "Green Citrus Spark",
+    "name_ja": "グリーンシトラススパーク",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "orange juice",
+        "name_ja": "オレンジジュース",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "orange",
+        "name_ja": "オレンジ",
+        "amount": "1 orange (131 g)",
+        "unit": "orange"
+      },
+      {
+        "name_en": "kale",
+        "name_ja": "ケール",
+        "amount": "1/2 cup (34 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1 tsp (2 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the orange juice into the blender.",
+      "Add the spinach, orange, kale and fresh ginger.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オレンジジュースをブレンダーに入れる。",
+      "ほうれん草、オレンジ、ケール、生姜を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 200,
+      "protein_g": 5.2,
+      "fiber_g": 5.0,
+      "vitamin_c_mg": 180
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "winter"
+  },
+  {
+    "id": "green-14",
+    "name_en": "Parsley Pear Fresh",
+    "name_ja": "パセリペアフレッシュ",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "parsley",
+        "name_ja": "パセリ",
+        "amount": "1 cup (60 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pear",
+        "name_ja": "なし",
+        "amount": "1 pear (178 g)",
+        "unit": "pear"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "lemon juice",
+        "name_ja": "レモン汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the parsley, pear, banana and lemon juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "パセリ、なし、バナナ、レモン汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 210,
+      "protein_g": 4.2,
+      "fiber_g": 9.1,
+      "vitamin_c_mg": 97
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "green-15",
+    "name_en": "Green Berry Meadow",
+    "name_ja": "グリーンベリーメドウ",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "blueberries",
+        "name_ja": "ブルーベリー",
+        "amount": "1 cup (148 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "chia seeds",
+        "name_ja": "チアシード",
+        "amount": "1 tbsp (12 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender and add the spinach.",
+      "Blend for 30 seconds, until the greens are fully broken down.",
+      "Add the blueberries, banana and chia seeds and blend on high for 45 seconds.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクとほうれん草をブレンダーに入れる。",
+      "葉野菜が完全に崩れるまで、30秒ブレンドする。",
+      "残りのブルーベリー、バナナ、チアシードを加えて、高速で45秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 161,
+      "protein_g": 3.8,
+      "fiber_g": 6.4,
+      "vitamin_c_mg": 14
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "green-16",
+    "name_en": "Zesty Green Morning",
+    "name_ja": "ゼスティグリーンモーニング",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "Swiss chard",
+        "name_ja": "スイスチャード",
+        "amount": "1 cup (36 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "orange",
+        "name_ja": "オレンジ",
+        "amount": "1 orange (131 g)",
+        "unit": "orange"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1 tsp (2 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the Swiss chard, orange, fresh ginger and mint leaves.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra orange, and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "スイスチャード、オレンジ、生姜、ミントの葉を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、オレンジを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 122,
+      "protein_g": 3.0,
+      "fiber_g": 4.5,
+      "vitamin_c_mg": 91
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "winter"
+  },
+  {
+    "id": "green-17",
+    "name_en": "Cucumber Kiwi Cool",
+    "name_ja": "キュウリキウイクール",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cucumber",
+        "name_ja": "きゅうり",
+        "amount": "1 cup (104 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "kiwi",
+        "name_ja": "キウイ",
+        "amount": "1 kiwi (69 g)",
+        "unit": "kiwi"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1/2 cup (15 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the cucumber, kiwi, spinach and lime juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "きゅうり、キウイ、ほうれん草、ライム汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 66,
+      "protein_g": 1.9,
+      "fiber_g": 3.0,
+      "vitamin_c_mg": 82
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "low-sugar"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "green-18",
+    "name_en": "Green Peach Garden",
+    "name_ja": "グリーンピーチガーデン",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "romaine lettuce",
+        "name_ja": "ロメインレタス",
+        "amount": "1 cup (47 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "peach",
+        "name_ja": "もも",
+        "amount": "1 cup (154 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "flaxseed",
+        "name_ja": "亜麻仁",
+        "amount": "1 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the romaine lettuce, peach, banana and flaxseed.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "ロメインレタス、もも、バナナ、亜麻仁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 206,
+      "protein_g": 5.5,
+      "fiber_g": 7.6,
+      "vitamin_c_mg": 21
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "green-19",
+    "name_en": "Swiss Chard Sunrise",
+    "name_ja": "スイスチャードサンライズ",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "Swiss chard",
+        "name_ja": "スイスチャード",
+        "amount": "1 cup (36 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pineapple",
+        "name_ja": "パイナップル",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender and add the Swiss chard.",
+      "Blend for 30 seconds, until the greens are fully broken down.",
+      "Add the mango, pineapple and banana and blend on high for 45 seconds.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクとスイスチャードをブレンダーに入れる。",
+      "葉野菜が完全に崩れるまで、30秒ブレンドする。",
+      "残りのマンゴー、パイナップル、バナナを加えて、高速で45秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 270,
+      "protein_g": 5.5,
+      "fiber_g": 6.6,
+      "vitamin_c_mg": 86
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "green-20",
+    "name_en": "Romaine Lime Light",
+    "name_ja": "ロメインライムライト",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "romaine lettuce",
+        "name_ja": "ロメインレタス",
+        "amount": "1 cup (47 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "green apple",
+        "name_ja": "青りんご",
+        "amount": "1/2 apple (91 g)",
+        "unit": "apple"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the romaine lettuce, lime juice, green apple and mint leaves.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra green apple slices, and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "ロメインレタス、ライム汁、青りんご、ミントの葉を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、青りんごを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 55,
+      "protein_g": 1.0,
+      "fiber_g": 2.0,
+      "vitamin_c_mg": 12
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "low-sugar"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "green-21",
+    "name_en": "Green Grape Garden",
+    "name_ja": "グリーングレープガーデン",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "grapes",
+        "name_ja": "ぶどう",
+        "amount": "1 cup (151 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "kiwi",
+        "name_ja": "キウイ",
+        "amount": "1 kiwi (69 g)",
+        "unit": "kiwi"
+      },
+      {
+        "name_en": "chia seeds",
+        "name_ja": "チアシード",
+        "amount": "1 tbsp (12 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the spinach, grapes, kiwi and chia seeds.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "ほうれん草、ぶどう、キウイ、チアシードを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 211,
+      "protein_g": 4.8,
+      "fiber_g": 9.2,
+      "vitamin_c_mg": 84
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "green-22",
+    "name_en": "Matcha Green Morning",
+    "name_ja": "抹茶グリーンモーニング",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1/2 cup (15 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "matcha powder",
+        "name_ja": "抹茶パウダー",
+        "amount": "1 tsp (2 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the spinach, banana, matcha powder and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "ほうれん草、バナナ、抹茶パウダー、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 176,
+      "protein_g": 3.4,
+      "fiber_g": 4.2,
+      "vitamin_c_mg": 14
+    },
+    "tags": [
+      "green",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "green-23",
+    "name_en": "Celery Apple Fresh",
+    "name_ja": "セロリリンゴフレッシュ",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "celery",
+        "name_ja": "セロリ",
+        "amount": "1 stalk (40 g)",
+        "unit": "stalk"
+      },
+      {
+        "name_en": "green apple",
+        "name_ja": "青りんご",
+        "amount": "1 apple (182 g)",
+        "unit": "apple"
+      },
+      {
+        "name_en": "cucumber",
+        "name_ja": "きゅうり",
+        "amount": "1/2 cup (52 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lemon juice",
+        "name_ja": "レモン汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the celery, green apple, cucumber and lemon juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "セロリ、青りんご、きゅうり、レモン汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 113,
+      "protein_g": 1.1,
+      "fiber_g": 5.2,
+      "vitamin_c_mg": 16
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "low-sugar"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "green-24",
+    "name_en": "Green Melon Meadow",
+    "name_ja": "グリーンメロンメドウ",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1/2 cup (15 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "watermelon",
+        "name_ja": "すいか",
+        "amount": "1 cup (152 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "kiwi",
+        "name_ja": "キウイ",
+        "amount": "1/2 kiwi (34 g)",
+        "unit": "kiwi"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the spinach, watermelon, kiwi and mint leaves.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra watermelon, and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "ほうれん草、すいか、キウイ、ミントの葉を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、すいかを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 122,
+      "protein_g": 2.9,
+      "fiber_g": 2.8,
+      "vitamin_c_mg": 62
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "green-25",
+    "name_en": "Herby Green Sunrise",
+    "name_ja": "ハーブグリーンサンライズ",
+    "category": "green",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "kale",
+        "name_ja": "ケール",
+        "amount": "1/2 cup (34 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "parsley",
+        "name_ja": "パセリ",
+        "amount": "1/2 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1 tsp (2 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the kale, parsley, mango, banana and fresh ginger.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "ケール、パセリ、マンゴー、バナナ、生姜を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 126,
+      "protein_g": 3.2,
+      "fiber_g": 3.2,
+      "vitamin_c_mg": 58
+    },
+    "tags": [
+      "green",
+      "vegan",
+      "dairy-free",
+      "breakfast"
+    ],
+    "season": "spring"
+  },
+  {
+    "id": "fruit-11",
+    "name_en": "Papaya Sunrise Glow",
+    "name_ja": "パパイヤサンライズグロー",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut milk",
+        "name_ja": "ココナッツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "papaya",
+        "name_ja": "パパイヤ",
+        "amount": "1 cup (140 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1/2 tsp (1 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the coconut milk into the blender.",
+      "Add the papaya, mango, banana and fresh ginger.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツミルクをブレンダーに入れる。",
+      "パパイヤ、マンゴー、バナナ、生姜を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 265,
+      "protein_g": 3.0,
+      "fiber_g": 5.3,
+      "vitamin_c_mg": 124
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "fruit-12",
+    "name_en": "Kiwi Lime Sparkle",
+    "name_ja": "キウイライムスパークル",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "kiwi",
+        "name_ja": "キウイ",
+        "amount": "1 kiwi (69 g)",
+        "unit": "kiwi"
+      },
+      {
+        "name_en": "green apple",
+        "name_ja": "青りんご",
+        "amount": "1/2 apple (91 g)",
+        "unit": "apple"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the kiwi, green apple, lime juice, honey and mint leaves.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra kiwi slices, and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "キウイ、青りんご、ライム汁、はちみつ、ミントの葉を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、キウイを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 130,
+      "protein_g": 1.5,
+      "fiber_g": 5.1,
+      "vitamin_c_mg": 83
+    },
+    "tags": [
+      "fruit",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "fruit-13",
+    "name_en": "Raspberry Vanilla Morning",
+    "name_ja": "ラズベリーバニラモーニング",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "raspberries",
+        "name_ja": "ラズベリー",
+        "amount": "1 cup (123 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the raspberries, banana, vanilla extract and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "ラズベリー、バナナ、バニラエッセンス、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 243,
+      "protein_g": 3.8,
+      "fiber_g": 11.1,
+      "vitamin_c_mg": 42
+    },
+    "tags": [
+      "fruit",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-14",
+    "name_en": "Blueberry Morning Mist",
+    "name_ja": "ブルーベリーモーニングミスト",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "blueberries",
+        "name_ja": "ブルーベリー",
+        "amount": "1 cup (148 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "rolled oats",
+        "name_ja": "オートミール",
+        "amount": "1/2 cup (40 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cinnamon",
+        "name_ja": "シナモン",
+        "amount": "1/2 tsp (1 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the blueberries, banana, rolled oats and cinnamon.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "ブルーベリー、バナナ、オートミール、シナモンを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 466,
+      "protein_g": 10.8,
+      "fiber_g": 13.4,
+      "vitamin_c_mg": 24
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "fruit-15",
+    "name_en": "Apple Cinnamon Morning",
+    "name_ja": "アップルシナモンモーニング",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "apple",
+        "name_ja": "りんご",
+        "amount": "1 apple (182 g)",
+        "unit": "apple"
+      },
+      {
+        "name_en": "rolled oats",
+        "name_ja": "オートミール",
+        "amount": "1/2 cup (40 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cinnamon",
+        "name_ja": "シナモン",
+        "amount": "1 tsp (3 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the apple, rolled oats, cinnamon and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra apple slices, and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "りんご、オートミール、シナモン、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、りんごを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 158,
+      "protein_g": 3.4,
+      "fiber_g": 4.9,
+      "vitamin_c_mg": 4
+    },
+    "tags": [
+      "fruit",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "fruit-16",
+    "name_en": "Grapefruit Sunrise Cup",
+    "name_ja": "グレープフルーツサンライズカップ",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "orange juice",
+        "name_ja": "オレンジジュース",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "grapefruit",
+        "name_ja": "グレープフルーツ",
+        "amount": "1 cup (230 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the orange juice into the blender.",
+      "Add the grapefruit, banana, honey and mint leaves.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オレンジジュースをブレンダーに入れる。",
+      "グレープフルーツ、バナナ、はちみつ、ミントの葉を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 298,
+      "protein_g": 4.8,
+      "fiber_g": 6.3,
+      "vitamin_c_mg": 142
+    },
+    "tags": [
+      "fruit",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "winter"
+  },
+  {
+    "id": "fruit-17",
+    "name_en": "Peach Raspberry Cloud",
+    "name_ja": "ピーチラズベリークラウド",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "peach",
+        "name_ja": "もも",
+        "amount": "1 cup (154 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "raspberries",
+        "name_ja": "ラズベリー",
+        "amount": "1/2 cup (62 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the peach, raspberries, banana and vanilla extract.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "もも、ラズベリー、バナナ、バニラエッセンスを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 306,
+      "protein_g": 10.8,
+      "fiber_g": 7.8,
+      "vitamin_c_mg": 31
+    },
+    "tags": [
+      "fruit",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-18",
+    "name_en": "Mango Coconut Dream",
+    "name_ja": "マンゴココナッツドリーム",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut milk",
+        "name_ja": "ココナッツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "coconut flakes",
+        "name_ja": "ココナッツフレーク",
+        "amount": "2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the coconut milk into the blender.",
+      "Add the mango, banana, coconut flakes and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra mango slices, and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツミルクをブレンダーに入れる。",
+      "マンゴー、バナナ、ココナッツフレーク、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、マンゴーを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 354,
+      "protein_g": 3.8,
+      "fiber_g": 6.0,
+      "vitamin_c_mg": 66
+    },
+    "tags": [
+      "fruit",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-19",
+    "name_en": "Strawberry Kiwi Splash",
+    "name_ja": "ストロベリーキウイスプラッシュ",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "strawberries",
+        "name_ja": "いちご",
+        "amount": "1 cup (152 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "kiwi",
+        "name_ja": "キウイ",
+        "amount": "1 kiwi (69 g)",
+        "unit": "kiwi"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the strawberries, kiwi, banana and lime juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "いちご、キウイ、バナナ、ライム汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 148,
+      "protein_g": 2.5,
+      "fiber_g": 6.6,
+      "vitamin_c_mg": 169
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "spring"
+  },
+  {
+    "id": "fruit-20",
+    "name_en": "Blackberry Vanilla Morning",
+    "name_ja": "ブラックベリーバニラモーニング",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "blackberries",
+        "name_ja": "ブラックベリー",
+        "amount": "1 cup (144 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "Greek yogurt",
+        "name_ja": "ギリシャヨーグルト",
+        "amount": "1/2 cup (122 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the blackberries, banana, vanilla extract and Greek yogurt.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "ブラックベリー、バナナ、バニラエッセンス、ギリシャヨーグルトを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 141,
+      "protein_g": 8.2,
+      "fiber_g": 5.5,
+      "vitamin_c_mg": 20
+    },
+    "tags": [
+      "fruit",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-21",
+    "name_en": "Banana Oat Morning",
+    "name_ja": "バナナオーツモーニング",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "rolled oats",
+        "name_ja": "オートミール",
+        "amount": "1/2 cup (40 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "cinnamon",
+        "name_ja": "シナモン",
+        "amount": "1/2 tsp (1 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the banana, rolled oats, honey and cinnamon.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra banana slices, and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "バナナ、オートミール、はちみつ、シナモンを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、バナナを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 414,
+      "protein_g": 9.7,
+      "fiber_g": 9.8,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "fruit",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "fruit-22",
+    "name_en": "Pineapple Mint Cooler",
+    "name_ja": "パイナップルミントクーラー",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pineapple",
+        "name_ja": "パイナップル",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1 cup (24 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the pineapple, mint leaves, lime juice and banana.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "パイナップル、ミントの葉、ライム汁、バナナを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 196,
+      "protein_g": 3.0,
+      "fiber_g": 5.3,
+      "vitamin_c_mg": 102
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-23",
+    "name_en": "Berry Peach Sunrise",
+    "name_ja": "ベリーピーチサンライズ",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mixed berries",
+        "name_ja": "ミックスベリー",
+        "amount": "1 cup (140 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "peach",
+        "name_ja": "もも",
+        "amount": "1/2 cup (77 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "chia seeds",
+        "name_ja": "チアシード",
+        "amount": "1 tbsp (12 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the mixed berries, peach, banana and chia seeds.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "ミックスベリー、もも、バナナ、チアシードを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 293,
+      "protein_g": 6.0,
+      "fiber_g": 14.2,
+      "vitamin_c_mg": 35
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-24",
+    "name_en": "Melon Berry Breeze",
+    "name_ja": "メロンベリーブリーズ",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "watermelon",
+        "name_ja": "すいか",
+        "amount": "1 cup (152 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "blueberries",
+        "name_ja": "ブルーベリー",
+        "amount": "1/2 cup (74 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the watermelon, blueberries, mint leaves and lime juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra watermelon, and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "すいか、ブルーベリー、ミントの葉、ライム汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、すいかを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 97,
+      "protein_g": 1.9,
+      "fiber_g": 3.1,
+      "vitamin_c_mg": 27
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "fruit-25",
+    "name_en": "Citrus Berry Morning",
+    "name_ja": "シトラスベリーモーニング",
+    "category": "fruit",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "orange juice",
+        "name_ja": "オレンジジュース",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "strawberries",
+        "name_ja": "いちご",
+        "amount": "1 cup (152 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "orange",
+        "name_ja": "オレンジ",
+        "amount": "1 orange (131 g)",
+        "unit": "orange"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1/2 tsp (1 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the orange juice into the blender.",
+      "Add the strawberries, orange, banana and fresh ginger.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オレンジジュースをブレンダーに入れる。",
+      "いちご、オレンジ、バナナ、生姜を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 139,
+      "protein_g": 2.4,
+      "fiber_g": 4.1,
+      "vitamin_c_mg": 113
+    },
+    "tags": [
+      "fruit",
+      "vegan",
+      "dairy-free",
+      "breakfast",
+      "kid-friendly"
+    ],
+    "season": "winter"
+  },
+  {
+    "id": "protein-06",
+    "name_en": "Oat Protein Morning",
+    "name_ja": "オーツプロテインモーニング",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "vanilla protein powder",
+        "name_ja": "バニラプロテインパウダー",
+        "amount": "1 scoop (30 g)",
+        "unit": "scoop"
+      },
+      {
+        "name_en": "rolled oats",
+        "name_ja": "オートミール",
+        "amount": "1/2 cup (40 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "cinnamon",
+        "name_ja": "シナモン",
+        "amount": "1/2 tsp (1 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the vanilla protein powder, rolled oats, banana and cinnamon.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra banana slices, and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "バニラプロテインパウダー、オートミール、バナナ、シナモンを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、バナナを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 502,
+      "protein_g": 33.6,
+      "fiber_g": 10.8,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-07",
+    "name_en": "Banana Cocoa Power",
+    "name_ja": "バナナココアパワー",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1 tbsp (5 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "peanut butter",
+        "name_ja": "ピーナッツバター",
+        "amount": "1 tbsp (16 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the banana, cocoa powder, peanut butter and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "バナナ、ココアパウダー、ピーナッツバター、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 394,
+      "protein_g": 13.8,
+      "fiber_g": 6.6,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-08",
+    "name_en": "Green Protein Morning",
+    "name_ja": "グリーンプロテインモーニング",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "vanilla protein powder",
+        "name_ja": "バニラプロテインパウダー",
+        "amount": "1 scoop (30 g)",
+        "unit": "scoop"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1 cup (30 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the vanilla protein powder, spinach, banana and mango.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "バニラプロテインパウダー、ほうれん草、バナナ、マンゴーを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 312,
+      "protein_g": 27.9,
+      "fiber_g": 6.1,
+      "vitamin_c_mg": 48
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-09",
+    "name_en": "Cocoa Almond Power",
+    "name_ja": "ココアアーモンドパワー",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1 tbsp (5 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "almond butter",
+        "name_ja": "アーモンドバター",
+        "amount": "2 tbsp (32 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "pitted dates",
+        "name_ja": "デーツ",
+        "amount": "2 pitted dates (48 g)",
+        "unit": "pitted dates"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the cocoa powder, almond butter, banana and pitted dates.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra banana slices, and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "ココアパウダー、アーモンドバター、バナナ、デーツを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、バナナを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 480,
+      "protein_g": 11.3,
+      "fiber_g": 12.9,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-10",
+    "name_en": "Mango Protein Sunrise",
+    "name_ja": "マンゴプロテインサンライズ",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut milk",
+        "name_ja": "ココナッツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "vanilla protein powder",
+        "name_ja": "バニラプロテインパウダー",
+        "amount": "1 scoop (30 g)",
+        "unit": "scoop"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "chia seeds",
+        "name_ja": "チアシード",
+        "amount": "1 tbsp (12 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the coconut milk into the blender.",
+      "Add the vanilla protein powder, mango, banana and chia seeds.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツミルクをブレンダーに入れる。",
+      "バニラプロテインパウダー、マンゴー、バナナ、チアシードを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 215,
+      "protein_g": 14.5,
+      "fiber_g": 5.1,
+      "vitamin_c_mg": 33
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "protein-11",
+    "name_en": "Tofu Berry Power",
+    "name_ja": "豆腐ベリーパワー",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "soy milk",
+        "name_ja": "豆乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "silken tofu",
+        "name_ja": "絹ごし豆腐",
+        "amount": "1/2 cup (126 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mixed berries",
+        "name_ja": "ミックスベリー",
+        "amount": "1 cup (140 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the soy milk into the blender.",
+      "Add the silken tofu, mixed berries, banana and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "豆乳をブレンダーに入れる。",
+      "絹ごし豆腐、ミックスベリー、バナナ、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 304,
+      "protein_g": 14.7,
+      "fiber_g": 8.1,
+      "vitamin_c_mg": 25
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-12",
+    "name_en": "Peanut Banana Builder",
+    "name_ja": "ピーナッツバナナビルダー",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "peanut butter",
+        "name_ja": "ピーナッツバター",
+        "amount": "2 tbsp (32 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "rolled oats",
+        "name_ja": "オートミール",
+        "amount": "1/2 cup (40 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1/2 tbsp (2 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the peanut butter, banana, rolled oats and cocoa powder.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra banana slices, and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "ピーナッツバター、バナナ、オートミール、ココアパウダーを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、バナナを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 605,
+      "protein_g": 22.1,
+      "fiber_g": 11.1,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-13",
+    "name_en": "Chia Protein Morning",
+    "name_ja": "チアプロテインモーニング",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "vanilla protein powder",
+        "name_ja": "バニラプロテインパウダー",
+        "amount": "1 scoop (30 g)",
+        "unit": "scoop"
+      },
+      {
+        "name_en": "chia seeds",
+        "name_ja": "チアシード",
+        "amount": "1 tbsp (12 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "strawberries",
+        "name_ja": "いちご",
+        "amount": "1 cup (152 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the vanilla protein powder, chia seeds, strawberries and banana.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "バニラプロテインパウダー、チアシード、いちご、バナナを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 310,
+      "protein_g": 28.6,
+      "fiber_g": 10.6,
+      "vitamin_c_mg": 94
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-14",
+    "name_en": "Hemp Seed Power Cup",
+    "name_ja": "ヘンプシードパワーカップ",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "hemp seeds",
+        "name_ja": "ヘンプシード",
+        "amount": "1 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "peanut butter",
+        "name_ja": "ピーナッツバター",
+        "amount": "1 tbsp (16 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1/2 tbsp (2 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the hemp seeds, banana, peanut butter and cocoa powder.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "ヘンプシード、バナナ、ピーナッツバター、ココアパウダーを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 381,
+      "protein_g": 11.6,
+      "fiber_g": 8.4,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-15",
+    "name_en": "Cottage Cheese Berry Power",
+    "name_ja": "カッテージチーズベリーパワー",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cottage cheese",
+        "name_ja": "カッテージチーズ",
+        "amount": "1/2 cup (113 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "blueberries",
+        "name_ja": "ブルーベリー",
+        "amount": "1 cup (148 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the cottage cheese, blueberries, banana and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra blueberries, and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "カッテージチーズ、ブルーベリー、バナナ、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、ブルーベリーを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 204,
+      "protein_g": 11.4,
+      "fiber_g": 2.6,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-16",
+    "name_en": "Pumpkin Seed Power",
+    "name_ja": "パンプキンシードパワー",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pumpkin seeds",
+        "name_ja": "かぼちゃの種",
+        "amount": "1 tbsp (9 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "rolled oats",
+        "name_ja": "オートミール",
+        "amount": "1/2 cup (40 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cinnamon",
+        "name_ja": "シナモン",
+        "amount": "1/2 tsp (1 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the pumpkin seeds, banana, rolled oats and cinnamon.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "かぼちゃの種、バナナ、オートミール、シナモンを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 342,
+      "protein_g": 10.3,
+      "fiber_g": 8.4,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "protein-17",
+    "name_en": "Cashew Cocoa Morning",
+    "name_ja": "カシューココアモーニング",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cashew butter",
+        "name_ja": "カシューバター",
+        "amount": "2 tbsp (32 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1 tbsp (5 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "pitted dates",
+        "name_ja": "デーツ",
+        "amount": "2 pitted dates (48 g)",
+        "unit": "pitted dates"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the cashew butter, cocoa powder, banana and pitted dates.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "カシューバター、ココアパウダー、バナナ、デーツを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 560,
+      "protein_g": 11.3,
+      "fiber_g": 11.9,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-18",
+    "name_en": "Strawberry Protein Cloud",
+    "name_ja": "ストロベリープロテインクラウド",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "soy milk",
+        "name_ja": "豆乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "vanilla protein powder",
+        "name_ja": "バニラプロテインパウダー",
+        "amount": "1 scoop (30 g)",
+        "unit": "scoop"
+      },
+      {
+        "name_en": "strawberries",
+        "name_ja": "いちご",
+        "amount": "1 cup (152 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the soy milk into the blender.",
+      "Add the vanilla protein powder, strawberries, banana and vanilla extract.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra strawberries, and serve right away."
+    ],
+    "steps_ja": [
+      "豆乳をブレンダーに入れる。",
+      "バニラプロテインパウダー、いちご、バナナ、バニラエッセンスを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、いちごを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 314,
+      "protein_g": 32.6,
+      "fiber_g": 6.5,
+      "vitamin_c_mg": 94
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "spring"
+  },
+  {
+    "id": "protein-19",
+    "name_en": "Peanut Oat Power Cup",
+    "name_ja": "ピーナッツオーツパワーカップ",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "peanut butter",
+        "name_ja": "ピーナッツバター",
+        "amount": "2 tbsp (32 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "rolled oats",
+        "name_ja": "オートミール",
+        "amount": "1/2 cup (40 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the peanut butter, rolled oats, banana and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "ピーナッツバター、オートミール、バナナ、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 631,
+      "protein_g": 21.6,
+      "fiber_g": 10.1,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "protein-20",
+    "name_en": "Blueberry Almond Strength",
+    "name_ja": "ブルーベリーアーモンドストレングス",
+    "category": "protein",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "almond butter",
+        "name_ja": "アーモンドバター",
+        "amount": "2 tbsp (32 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "blueberries",
+        "name_ja": "ブルーベリー",
+        "amount": "1 cup (148 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "vanilla protein powder",
+        "name_ja": "バニラプロテインパウダー",
+        "amount": "1/2 scoop (15 g)",
+        "unit": "scoop"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the almond butter, blueberries, vanilla protein powder and banana.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "アーモンドバター、ブルーベリー、バニラプロテインパウダー、バナナを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 213,
+      "protein_g": 10.9,
+      "fiber_g": 4.8,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "protein",
+      "breakfast",
+      "post-workout",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "detox-04",
+    "name_en": "Beet Berry Cleanse",
+    "name_ja": "ビーツベリークレンズ",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "beets",
+        "name_ja": "ビーツ",
+        "amount": "1 cup (85 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "blueberries",
+        "name_ja": "ブルーベリー",
+        "amount": "1/2 cup (74 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "lemon juice",
+        "name_ja": "レモン汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the beets, blueberries, banana and lemon juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra blueberries, and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "ビーツ、ブルーベリー、バナナ、レモン汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、ブルーベリーを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 136,
+      "protein_g": 2.6,
+      "fiber_g": 5.0,
+      "vitamin_c_mg": 20
+    },
+    "tags": [
+      "detox",
+      "vegan",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "detox-05",
+    "name_en": "Lemon Mint Reset",
+    "name_ja": "レモンミントリセット",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lemon juice",
+        "name_ja": "レモン汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1 cup (24 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cucumber",
+        "name_ja": "きゅうり",
+        "amount": "1/2 cup (52 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the lemon juice, mint leaves, cucumber and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "レモン汁、ミントの葉、きゅうり、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 100,
+      "protein_g": 1.9,
+      "fiber_g": 1.8,
+      "vitamin_c_mg": 20
+    },
+    "tags": [
+      "detox",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "detox-06",
+    "name_en": "Celery Cucumber Fresh",
+    "name_ja": "セロリキュウリフレッシュ",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "celery",
+        "name_ja": "セロリ",
+        "amount": "1 stalk (40 g)",
+        "unit": "stalk"
+      },
+      {
+        "name_en": "cucumber",
+        "name_ja": "きゅうり",
+        "amount": "1 cup (104 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "green apple",
+        "name_ja": "青りんご",
+        "amount": "1/2 apple (91 g)",
+        "unit": "apple"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the celery, cucumber, green apple and lime juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "セロリ、きゅうり、青りんご、ライム汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 74,
+      "protein_g": 1.2,
+      "fiber_g": 3.3,
+      "vitamin_c_mg": 12
+    },
+    "tags": [
+      "detox",
+      "vegan",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "detox-07",
+    "name_en": "Turmeric Carrot Sunrise",
+    "name_ja": "ターメリックキャロットサンライズ",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "carrot",
+        "name_ja": "にんじん",
+        "amount": "1 carrot (61 g)",
+        "unit": "carrot"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "turmeric",
+        "name_ja": "ターメリック",
+        "amount": "1 tsp (3 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1/2 tsp (1 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the carrot, mango, turmeric, fresh ginger and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "にんじん、マンゴー、ターメリック、生姜、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 146,
+      "protein_g": 2.6,
+      "fiber_g": 3.4,
+      "vitamin_c_mg": 34
+    },
+    "tags": [
+      "detox",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "detox-08",
+    "name_en": "Green Apple Cleanse",
+    "name_ja": "グリーンアップルクレンズ",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "green apple",
+        "name_ja": "青りんご",
+        "amount": "1 apple (182 g)",
+        "unit": "apple"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1/2 cup (15 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "celery",
+        "name_ja": "セロリ",
+        "amount": "1/2 stalk (20 g)",
+        "unit": "stalk"
+      },
+      {
+        "name_en": "lemon juice",
+        "name_ja": "レモン汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the green apple, spinach, celery and lemon juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra green apple slices, and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "青りんご、ほうれん草、セロリ、レモン汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、青りんごを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 53,
+      "protein_g": 0.6,
+      "fiber_g": 2.5,
+      "vitamin_c_mg": 9
+    },
+    "tags": [
+      "detox",
+      "vegan",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "detox-09",
+    "name_en": "Pineapple Ginger Reset",
+    "name_ja": "パイナップルジンジャーリセット",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pineapple",
+        "name_ja": "パイナップル",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1 tsp (2 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the pineapple, fresh ginger, mint leaves and lime juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "パイナップル、生姜、ミントの葉、ライム汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 140,
+      "protein_g": 2.0,
+      "fiber_g": 3.0,
+      "vitamin_c_mg": 93
+    },
+    "tags": [
+      "detox",
+      "vegan",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "detox-10",
+    "name_en": "Watermelon Mint Cleanse",
+    "name_ja": "スイカミントクレンズ",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "watermelon",
+        "name_ja": "すいか",
+        "amount": "1 cup (152 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1 cup (24 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "cucumber",
+        "name_ja": "きゅうり",
+        "amount": "1/2 cup (52 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the watermelon, mint leaves, lime juice and cucumber.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "すいか、ミントの葉、ライム汁、きゅうりを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 68,
+      "protein_g": 2.0,
+      "fiber_g": 2.4,
+      "vitamin_c_mg": 26
+    },
+    "tags": [
+      "detox",
+      "vegan",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "detox-11",
+    "name_en": "Kale Lemon Morning",
+    "name_ja": "ケールレモンモーニング",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "kale",
+        "name_ja": "ケール",
+        "amount": "1 cup (67 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lemon juice",
+        "name_ja": "レモン汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1/2 tsp (1 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender and add the kale.",
+      "Blend for 30 seconds, until the greens are fully broken down.",
+      "Add the lemon juice, banana and fresh ginger and blend on high for 45 seconds.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水とケールをブレンダーに入れる。",
+      "葉野菜が完全に崩れるまで、30秒ブレンドする。",
+      "残りのレモン汁、バナナ、生姜を加えて、高速で45秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 90,
+      "protein_g": 2.9,
+      "fiber_g": 2.9,
+      "vitamin_c_mg": 90
+    },
+    "tags": [
+      "detox",
+      "vegan",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "detox-12",
+    "name_en": "Berry Beet Glow",
+    "name_ja": "ベリービーツグロー",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut water",
+        "name_ja": "ココナッツウォーター",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "beets",
+        "name_ja": "ビーツ",
+        "amount": "1/2 cup (42 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "raspberries",
+        "name_ja": "ラズベリー",
+        "amount": "1 cup (123 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "lemon juice",
+        "name_ja": "レモン汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the coconut water into the blender.",
+      "Add the beets, raspberries, banana and lemon juice.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra raspberries, and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツウォーターをブレンダーに入れる。",
+      "ビーツ、ラズベリー、バナナ、レモン汁を加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、ラズベリーを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 185,
+      "protein_g": 3.5,
+      "fiber_g": 10.4,
+      "vitamin_c_mg": 50
+    },
+    "tags": [
+      "detox",
+      "vegan",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "detox-13",
+    "name_en": "Cucumber Lime Cool",
+    "name_ja": "キュウリライムクール",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cucumber",
+        "name_ja": "きゅうり",
+        "amount": "1 cup (104 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "lime juice",
+        "name_ja": "ライム汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1 cup (24 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "green apple",
+        "name_ja": "青りんご",
+        "amount": "1/2 apple (91 g)",
+        "unit": "apple"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the cucumber, lime juice, mint leaves and green apple.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "きゅうり、ライム汁、ミントの葉、青りんごを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 39,
+      "protein_g": 0.9,
+      "fiber_g": 2.1,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "detox",
+      "vegan",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "detox-14",
+    "name_en": "Ginger Peach Cleanse",
+    "name_ja": "ジンジャーピーチクレンズ",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "water",
+        "name_ja": "水",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "peach",
+        "name_ja": "もも",
+        "amount": "1 cup (154 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1 tsp (2 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "lemon juice",
+        "name_ja": "レモン汁",
+        "amount": "1 tbsp (15 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the water into the blender.",
+      "Add the peach, fresh ginger, lemon juice, mint leaves and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "水をブレンダーに入れる。",
+      "もも、生姜、レモン汁、ミントの葉、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 103,
+      "protein_g": 1.8,
+      "fiber_g": 3.0,
+      "vitamin_c_mg": 19
+    },
+    "tags": [
+      "detox",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "detox-15",
+    "name_en": "Citrus Green Reset",
+    "name_ja": "シトラスグリーンリセット",
+    "category": "detox",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "orange juice",
+        "name_ja": "オレンジジュース",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "spinach",
+        "name_ja": "ほうれん草",
+        "amount": "1/2 cup (15 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "grapefruit",
+        "name_ja": "グレープフルーツ",
+        "amount": "1 cup (230 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "fresh ginger",
+        "name_ja": "生姜",
+        "amount": "1/2 tsp (1 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "mint leaves",
+        "name_ja": "ミントの葉",
+        "amount": "1/2 cup (12 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the orange juice into the blender and add the spinach and mint leaves.",
+      "Blend for 30 seconds, until the greens are fully broken down.",
+      "Add the grapefruit and fresh ginger and blend on high for 45 seconds.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オレンジジュースとほうれん草、ミントの葉をブレンダーに入れる。",
+      "葉野菜が完全に崩れるまで、30秒ブレンドする。",
+      "残りのグレープフルーツ、生姜を加えて、高速で45秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 218,
+      "protein_g": 4.5,
+      "fiber_g": 5.1,
+      "vitamin_c_mg": 141
+    },
+    "tags": [
+      "detox",
+      "vegan",
+      "dairy-free",
+      "low-sugar"
+    ],
+    "season": "winter"
+  },
+  {
+    "id": "dessert-03",
+    "name_en": "Mango Coconut Sundae Cup",
+    "name_ja": "マンゴココナッツサンデーカップ",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut milk",
+        "name_ja": "ココナッツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "coconut flakes",
+        "name_ja": "ココナッツフレーク",
+        "amount": "2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the coconut milk into the blender.",
+      "Add the mango, banana, coconut flakes and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra mango slices, and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツミルクをブレンダーに入れる。",
+      "マンゴー、バナナ、ココナッツフレーク、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、マンゴーを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 354,
+      "protein_g": 3.8,
+      "fiber_g": 6.0,
+      "vitamin_c_mg": 66
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly",
+      "dairy-free"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "dessert-04",
+    "name_en": "Peanut Butter Cup Dream",
+    "name_ja": "ピーナッツバターカップドリーム",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "peanut butter",
+        "name_ja": "ピーナッツバター",
+        "amount": "2 tbsp (32 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1 tbsp (5 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "frozen banana",
+        "name_ja": "冷凍バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "pitted dates",
+        "name_ja": "デーツ",
+        "amount": "2 pitted dates (48 g)",
+        "unit": "pitted dates"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the peanut butter, cocoa powder, frozen banana and pitted dates.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "ピーナッツバター、ココアパウダー、冷凍バナナ、デーツを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 560,
+      "protein_g": 13.3,
+      "fiber_g": 13.9,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "dessert-05",
+    "name_en": "Blueberry Cheesecake Cup",
+    "name_ja": "ブルーベリーチーズケーキカップ",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "blueberries",
+        "name_ja": "ブルーベリー",
+        "amount": "1 cup (148 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cottage cheese",
+        "name_ja": "カッテージチーズ",
+        "amount": "1/2 cup (113 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the blueberries, cottage cheese, banana, honey and vanilla extract.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "ブルーベリー、カッテージチーズ、バナナ、はちみつ、バニラエッセンスを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 210,
+      "protein_g": 11.4,
+      "fiber_g": 2.6,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "dessert-06",
+    "name_en": "Cocoa Avocado Mousse Cup",
+    "name_ja": "ココアアボカドムースカップ",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "almond milk",
+        "name_ja": "アーモンドミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "avocado",
+        "name_ja": "アボカド",
+        "amount": "1/2 avocado (100 g)",
+        "unit": "avocado"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1 tbsp (5 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "frozen banana",
+        "name_ja": "冷凍バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "maple syrup",
+        "name_ja": "メープルシロップ",
+        "amount": "1 tbsp (20 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the almond milk into the blender.",
+      "Add the avocado, cocoa powder, frozen banana, maple syrup and vanilla extract.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra avocado slices, and serve right away."
+    ],
+    "steps_ja": [
+      "アーモンドミルクをブレンダーに入れる。",
+      "アボカド、ココアパウダー、冷凍バナナ、メープルシロップ、バニラエッセンスを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、アボカドを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 318,
+      "protein_g": 4.7,
+      "fiber_g": 10.2,
+      "vitamin_c_mg": 15
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "dessert-07",
+    "name_en": "Cherry Vanilla Dream",
+    "name_ja": "チェリーバニラドリーム",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cherries",
+        "name_ja": "さくらんぼ",
+        "amount": "1 cup (154 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "Greek yogurt",
+        "name_ja": "ギリシャヨーグルト",
+        "amount": "1/2 cup (122 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the cherries, Greek yogurt, banana, vanilla extract and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "さくらんぼ、ギリシャヨーグルト、バナナ、バニラエッセンス、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 396,
+      "protein_g": 22.2,
+      "fiber_g": 4.5,
+      "vitamin_c_mg": 15
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "dessert-08",
+    "name_en": "Banana Split Morning",
+    "name_ja": "バナナスプリットモーニング",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "frozen banana",
+        "name_ja": "冷凍バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "strawberries",
+        "name_ja": "いちご",
+        "amount": "1/2 cup (76 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1/2 tbsp (2 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "peanut butter",
+        "name_ja": "ピーナッツバター",
+        "amount": "1 tbsp (16 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the frozen banana, strawberries, cocoa powder, peanut butter and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "冷凍バナナ、いちご、ココアパウダー、ピーナッツバター、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 413,
+      "protein_g": 13.8,
+      "fiber_g": 7.1,
+      "vitamin_c_mg": 54
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "dessert-09",
+    "name_en": "Peach Cream Dream",
+    "name_ja": "ピーチクリームドリーム",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "peach",
+        "name_ja": "もも",
+        "amount": "1 cup (154 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "Greek yogurt",
+        "name_ja": "ギリシャヨーグルト",
+        "amount": "1/2 cup (122 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the peach, Greek yogurt, banana, vanilla extract and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra peach slices, and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "もも、ギリシャヨーグルト、バナナ、バニラエッセンス、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、ももを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 379,
+      "protein_g": 22.1,
+      "fiber_g": 3.8,
+      "vitamin_c_mg": 15
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "dessert-10",
+    "name_en": "Raspberry Chocolate Cup",
+    "name_ja": "ラズベリーチョコレートカップ",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "raspberries",
+        "name_ja": "ラズベリー",
+        "amount": "1 cup (123 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1 tbsp (5 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "frozen banana",
+        "name_ja": "冷凍バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "maple syrup",
+        "name_ja": "メープルシロップ",
+        "amount": "1 tbsp (20 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the raspberries, cocoa powder, frozen banana and maple syrup.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "ラズベリー、ココアパウダー、冷凍バナナ、メープルシロップを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 7,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 150,
+      "protein_g": 3.1,
+      "fiber_g": 6.8,
+      "vitamin_c_mg": 18
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "dessert-11",
+    "name_en": "Coconut Pineapple Dream",
+    "name_ja": "ココナッツパイナップルドリーム",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut milk",
+        "name_ja": "ココナッツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pineapple",
+        "name_ja": "パイナップル",
+        "amount": "1 cup (165 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "coconut flakes",
+        "name_ja": "ココナッツフレーク",
+        "amount": "2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the coconut milk into the blender.",
+      "Add the pineapple, banana, coconut flakes and vanilla extract.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツミルクをブレンダーに入れる。",
+      "パイナップル、バナナ、ココナッツフレーク、バニラエッセンスを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 8,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 318,
+      "protein_g": 3.2,
+      "fiber_g": 5.7,
+      "vitamin_c_mg": 85
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly",
+      "vegan",
+      "dairy-free"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "dessert-12",
+    "name_en": "Cinnamon Apple Pie Cup",
+    "name_ja": "シナモンアップルパイカップ",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "oat milk",
+        "name_ja": "オーツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "apple",
+        "name_ja": "りんご",
+        "amount": "1 apple (182 g)",
+        "unit": "apple"
+      },
+      {
+        "name_en": "rolled oats",
+        "name_ja": "オートミール",
+        "amount": "1/2 cup (40 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "cinnamon",
+        "name_ja": "シナモン",
+        "amount": "1 tsp (3 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the oat milk into the blender.",
+      "Add the apple, rolled oats, cinnamon, honey and vanilla extract.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra apple slices, and serve right away."
+    ],
+    "steps_ja": [
+      "オーツミルクをブレンダーに入れる。",
+      "りんご、オートミール、シナモン、はちみつ、バニラエッセンスを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、りんごを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 3,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 419,
+      "protein_g": 8.9,
+      "fiber_g": 11.8,
+      "vitamin_c_mg": 8
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly",
+      "dairy-free"
+    ],
+    "season": "autumn"
+  },
+  {
+    "id": "dessert-13",
+    "name_en": "Chocolate Hazelnut Dream",
+    "name_ja": "チョコレートヘーゼルナッツドリーム",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "hazelnut butter",
+        "name_ja": "ヘーゼルナッツバター",
+        "amount": "2 tbsp (32 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "cocoa powder",
+        "name_ja": "ココアパウダー",
+        "amount": "1 tbsp (5 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "frozen banana",
+        "name_ja": "冷凍バナナ",
+        "amount": "1 banana (118 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "maple syrup",
+        "name_ja": "メープルシロップ",
+        "amount": "1 tbsp (20 g)",
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the hazelnut butter, cocoa powder, frozen banana and maple syrup.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "ヘーゼルナッツバター、ココアパウダー、冷凍バナナ、メープルシロップを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 4,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 499,
+      "protein_g": 15.3,
+      "fiber_g": 7.1,
+      "vitamin_c_mg": 10
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly"
+    ],
+    "season": "all"
+  },
+  {
+    "id": "dessert-14",
+    "name_en": "Mango Berry Sundae",
+    "name_ja": "マンゴベリーサンデー",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "coconut milk",
+        "name_ja": "ココナッツミルク",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mango",
+        "name_ja": "マンゴー",
+        "amount": "1/2 cup (82 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "mixed berries",
+        "name_ja": "ミックスベリー",
+        "amount": "1 cup (140 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "coconut flakes",
+        "name_ja": "ココナッツフレーク",
+        "amount": "1 tbsp (5 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "honey",
+        "name_ja": "はちみつ",
+        "amount": "1/2 tbsp (10 g)",
+        "unit": "tbsp"
+      },
+      {
+        "name_en": "ice cubes",
+        "name_ja": "氷",
+        "amount": "1 cup (130 g)",
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Pour the coconut milk into the blender.",
+      "Add the mango, mixed berries, banana, coconut flakes and honey.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Add the ice and blend again for 15 seconds, until thick and cold.",
+      "Pour into a glass and serve right away."
+    ],
+    "steps_ja": [
+      "ココナッツミルクをブレンダーに入れる。",
+      "マンゴー、ミックスベリー、バナナ、ココナッツフレーク、はちみつを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "氷を加えて、とろりと冷たくなるまで15秒ほどもう一度ブレンドする。",
+      "グラスに注いで、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 5,
+    "servings": 1,
+    "nutrition": {
+      "calories_kcal": 339,
+      "protein_g": 3.7,
+      "fiber_g": 8.8,
+      "vitamin_c_mg": 56
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly",
+      "dairy-free"
+    ],
+    "season": "summer"
+  },
+  {
+    "id": "dessert-15",
+    "name_en": "Vanilla Pear Dream",
+    "name_ja": "バニラペアドリーム",
+    "category": "dessert",
+    "tier": "pro",
+    "ingredients": [
+      {
+        "name_en": "whole milk",
+        "name_ja": "牛乳",
+        "amount": "1 cup (240 ml)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "pear",
+        "name_ja": "なし",
+        "amount": "1 pear (178 g)",
+        "unit": "pear"
+      },
+      {
+        "name_en": "Greek yogurt",
+        "name_ja": "ギリシャヨーグルト",
+        "amount": "1/2 cup (122 g)",
+        "unit": "cup"
+      },
+      {
+        "name_en": "banana",
+        "name_ja": "バナナ",
+        "amount": "1/2 banana (59 g)",
+        "unit": "banana"
+      },
+      {
+        "name_en": "vanilla extract",
+        "name_ja": "バニラエッセンス",
+        "amount": "1 tsp (4 g)",
+        "unit": "tsp"
+      },
+      {
+        "name_en": "cinnamon",
+        "name_ja": "シナモン",
+        "amount": "1/2 tsp (1 g)",
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Pour the whole milk into the blender.",
+      "Add the pear, Greek yogurt, banana, vanilla extract and cinnamon.",
+      "Blend on high for 45–60 seconds, until completely smooth.",
+      "Pour into a glass, top with a few extra pear slices, and serve right away."
+    ],
+    "steps_ja": [
+      "牛乳をブレンダーに入れる。",
+      "なし、ギリシャヨーグルト、バナナ、バニラエッセンス、シナモンを加える。",
+      "なめらかになるまで、高速で45〜60秒ブレンドする。",
+      "グラスに注ぎ、なしを少しのせて、すぐにお召し上がりください。"
+    ],
+    "prep_minutes": 6,
+    "servings": 2,
+    "nutrition": {
+      "calories_kcal": 196,
+      "protein_g": 10.7,
+      "fiber_g": 3.9,
+      "vitamin_c_mg": 6
+    },
+    "tags": [
+      "dessert",
+      "kid-friendly"
+    ],
+    "season": "autumn"
+  }
+]
