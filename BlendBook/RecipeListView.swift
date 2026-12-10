@@ -21,19 +21,21 @@ struct RecipeListView: View {
         NavigationStack {
             Group {
                 if let error = recipeStore.loadErrorMessage {
-                    ContentUnavailableView(
-                        error,
-                        systemImage: "exclamationmark.triangle",
-                        description: Text("Recipes could not be loaded.")
-                    )
+                    ContentUnavailableView {
+                        Label(error, systemImage: "exclamationmark.triangle")
+                    } description: {
+                        Text("Recipes could not be loaded.")
+                    }
                 } else {
                     List {
                         filterSection
                         ForEach(groupedRecipes, id: \.title) { group in
-                            Section(group.title) {
+                            Section {
                                 ForEach(group.recipes) { recipe in
                                     recipeLink(recipe)
                                 }
+                            } header: {
+                                Text(group.title)
                             }
                         }
                         if visibleRecipes.isEmpty {

@@ -29,7 +29,7 @@ struct RecipeDetailView: View {
                     userData.toggleFavorite(recipe)
                 } label: {
                     Image(systemName: userData.isFavorite(recipe) ? "star.fill" : "star")
-                        .foregroundStyle(userData.isFavorite(recipe) ? .yellow : .primary)
+                        .foregroundStyle(userData.isFavorite(recipe) ? Color.yellow : Color.primary)
                 }
                 .accessibilityLabel("Favorites")
             }

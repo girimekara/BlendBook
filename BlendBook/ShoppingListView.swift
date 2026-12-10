@@ -19,10 +19,12 @@ struct ShoppingListView: View {
                 } else {
                     List {
                         ForEach(groupedItems, id: \.category) { group in
-                            Section(group.category.label) {
+                            Section {
                                 ForEach(group.items) { item in
                                     itemRow(item)
                                 }
+                            } header: {
+                                Text(group.category.label)
                             }
                         }
                     }
@@ -62,7 +64,7 @@ struct ShoppingListView: View {
                 userData.toggleChecked(item)
             } label: {
                 Image(systemName: item.isChecked ? "checkmark.circle.fill" : "circle")
-                    .foregroundStyle(item.isChecked ? .green : .secondary)
+                    .foregroundStyle(item.isChecked ? Color.green : Color.secondary)
             }
             .buttonStyle(.plain)
             VStack(alignment: .leading, spacing: 2) {

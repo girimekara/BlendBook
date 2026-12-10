@@ -68,7 +68,7 @@ struct IngredientSearchView: View {
                 .padding(.vertical, 6)
                 .frame(maxWidth: .infinity)
                 .background(isSelected ? Color.green : Color.secondary.opacity(0.15))
-                .foregroundStyle(isSelected ? .white : .primary)
+                .foregroundStyle(isSelected ? Color.white : Color.primary)
                 .clipShape(Capsule())
         }
         .buttonStyle(.plain)
